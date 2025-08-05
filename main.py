@@ -51,7 +51,6 @@ def conti(answer):
         number_2 = int(input('введите вторую цифру '))
         divis_result(number_1, number_2)
 
-
 def start():
     conti(input('Что поделаем? \n 1-складывать \n 2-вычитать \n 3-умножать \n 4-делить \n'))
 
